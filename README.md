@@ -51,6 +51,7 @@ Skills that teach Claude Code, Codex, Cursor and other agents to make launch vid
 - [Jitter](https://jitter.video) - Motion design you animate yourself, in the browser. Free plan (720p, watermark).
 - [Rotato](https://rotato.app) - 3D device mockup images and videos. One-time licence, free trial.
 - [Canva](https://www.canva.com) - Template-based video editing. Free plan.
+- [Orkas (VideoStudio)](https://orkas.ai/agents/video-studio/?source=gh_launchvid) - Turns supplied screen recordings into product demos with captions and narration. Free desktop app; model and generation costs depend on the provider.
 
 ## Screen recording
 
