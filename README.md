@@ -47,6 +47,7 @@ Skills that teach Claude Code, Codex, Cursor and other agents to make launch vid
 - [Arcade](https://www.arcade.software) - AI-generated product videos. Free credits (watermark); paid from $23/month billed yearly.
 - [Higgsfield](https://higgsfield.ai) - Generated AI video, animations and ads. Paid from $19/month.
 - [InVideo AI](https://invideo.io) - Prompt-to-video with stock footage and avatars. Paid from $9 per seat/month.
+- [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) - Turns a launch brief into a narrated, captioned draft and retrieves the render by task ID. MIT connector, metered API.
 - [Descript](https://www.descript.com) - Text-based video editing, screen recording and avatars. Free plan.
 - [Jitter](https://jitter.video) - Motion design you animate yourself, in the browser. Free plan (720p, watermark).
 - [Rotato](https://rotato.app) - 3D device mockup images and videos. One-time licence, free trial.
