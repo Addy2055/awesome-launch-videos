@@ -46,6 +46,7 @@ Skills that teach Claude Code, Codex, Cursor and other agents to make launch vid
 - [HeyGen](https://www.heygen.com) - AI-avatar and AI-generated videos. Free plan (3 videos/month, watermark); paid from $29/month.
 - [Arcade](https://www.arcade.software) - AI-generated product videos. Free credits (watermark); paid from $23/month billed yearly.
 - [Higgsfield](https://higgsfield.ai) - Generated AI video, animations and ads. Paid from $19/month.
+- [AdsTurbo](https://adsturbo.ai/) - Creates short product demos from store listings or product photos for e-commerce launches. Paid by subscription or credit pack.
 - [InVideo AI](https://invideo.io) - Prompt-to-video with stock footage and avatars. Paid from $9 per seat/month.
 - [Descript](https://www.descript.com) - Text-based video editing, screen recording and avatars. Free plan.
 - [Jitter](https://jitter.video) - Motion design you animate yourself, in the browser. Free plan (720p, watermark).
